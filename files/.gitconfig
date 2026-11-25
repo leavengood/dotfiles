@@ -1,0 +1,21 @@
+[user]
+    name = Ryan Leavengood
+    email = leavengood@gmail.com
+
+[commit]
+    verbose = true
+
+[init]
+    defaultBranch = main
+
+[merge]
+    conflictstyle = diff3
+
+[push]
+    autoSetupRemote = true
+    default = current
+
+[rebase]
+    autoStash = true
+    autoSquash = true
+    updateRefs = true

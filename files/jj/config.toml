@@ -1,0 +1,10 @@
+[user]
+name = "Ryan Leavengood"
+email = "leavengood@gmail.com"
+
+[ui]
+default-command = "log"
+editor = "vim"
+
+[templates]
+draft_commit_description = "builtin_draft_commit_description_with_diff"
