@@ -4,8 +4,12 @@ function fish_jj_prompt
     return 1
   end
 
+  set -l cyan (set_color cyan)
+  set -l normal (set_color normal)
+
+  printf " %s[%s " $cyan $normal
+
   jj log --ignore-working-copy --no-pager --no-graph --color always -r @ -T '
-    surround(" (", ")",
       separate(" ",
         bookmarks.join(", "),
         coalesce(
@@ -20,6 +24,6 @@ function fish_jj_prompt
         if(conflict, "(conflicted)"),
         if(divergent, "(divergent)")
       )
-    )
   '
+  printf " %s]%s" $cyan $normal
 end
