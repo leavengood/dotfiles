@@ -4,7 +4,14 @@ email = "leavengood@gmail.com"
 
 [ui]
 default-command = "log"
-editor = "vim"
+editor = "nvim"
 
 [templates]
 draft_commit_description = "builtin_draft_commit_description_with_diff"
+
+[aliases]
+b = ["bookmark"]
+c = ["commit"]
+d = ["describe"]
+l = ["log"]
+st = ["status"]
